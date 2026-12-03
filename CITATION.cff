@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or reference Kaizen OS, please cite this project."
+title: "Kaizen OS: Personal Execution System"
+authors:
+  - name: "Yami-no-Mi"
+    affiliation: "Independent project"
+version: 1.0.0
+date-released: 2026-12-04
+url: "https://github.com/Yami-no-Mi/kaizen-os"
+license: MIT

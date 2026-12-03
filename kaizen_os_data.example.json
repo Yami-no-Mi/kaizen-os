@@ -1,0 +1,1108 @@
+{
+  "schemaVersion": 2,
+  "app": "kaizen-personal-os",
+  "activeWeek": "2026-11-28",
+  "weeks": {
+    "2026-11-28": {
+      "days": {
+        "sat": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        },
+        "sun": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        },
+        "mon": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        },
+        "tue": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        },
+        "wed": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        },
+        "thu": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        },
+        "fri": {
+          "tasks": {},
+          "habits": {
+            "morning_plan": false,
+            "morning_walk": false,
+            "shutdown": false
+          },
+          "sleepHours": "",
+          "review": {
+            "win": "",
+            "blocker": "",
+            "change": "",
+            "evidence": "",
+            "notes": ""
+          }
+        }
+      },
+      "kpi": null
+    }
+  },
+  "history": [],
+  "createdAt": "",
+  "lastUpdated": "",
+  "plan": {
+    "schemaVersion": 2,
+    "title": "Kaizen OS — Personal Execution System",
+    "weekStartsOn": "Saturday",
+    "totalHoursPerDay": 24,
+    "totalHoursPerWeek": 168,
+    "days": [
+      {
+        "id": "sat",
+        "name": "Saturday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 4.0,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "class_thought",
+            "name": "Islamic Thought II",
+            "hours": 2.0,
+            "category": "university",
+            "note": "Attend according to the university timetable; this block is included in the daily time budget.",
+            "track": true,
+            "passive": false
+          },
+          {
+            "id": "gym",
+            "name": "Gym Session",
+            "hours": 1.5,
+            "category": "health",
+            "track": true,
+            "passive": false,
+            "note": "Allow 90 minutes for training; travel may take additional time. This block counts 90 minutes of training or attendance."
+          },
+          {
+            "id": "english",
+            "name": "English Practice",
+            "hours": 0.5,
+            "category": "english",
+            "track": true,
+            "passive": false,
+            "note": "30 minutes of focused practice, ideally active listening or reading with vocabulary notes or a short summary."
+          },
+          {
+            "id": "growth",
+            "name": "Reading & Intellectual Growth",
+            "hours": 0.5,
+            "category": "personal",
+            "track": true,
+            "passive": false,
+            "note": "Work on the activity already chosen. Do not use this block to start a new side project."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 10.5,
+        "activeTrackedCount": 6
+      },
+      {
+        "id": "sun",
+        "name": "Sunday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 4.5,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "class_logic",
+            "name": "Logic Circuits",
+            "hours": 2.0,
+            "category": "university",
+            "note": "The Sunday morning Database Lab is excluded from the execution plan, as is Probability and Statistics.",
+            "track": true,
+            "passive": false
+          },
+          {
+            "id": "gym",
+            "name": "Gym Session",
+            "hours": 1.5,
+            "category": "health",
+            "track": true,
+            "passive": false,
+            "note": "Allow 90 minutes for training; travel may take additional time. This block counts 90 minutes of training or attendance."
+          },
+          {
+            "id": "growth",
+            "name": "Reading & Intellectual Growth",
+            "hours": 0.5,
+            "category": "personal",
+            "track": true,
+            "passive": false,
+            "note": "Work on the activity already chosen. Do not use this block to start a new side project."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 10.5,
+        "activeTrackedCount": 5
+      },
+      {
+        "id": "mon",
+        "name": "Monday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 3.5,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "class_internet",
+            "name": "Internet Engineering",
+            "hours": 3.0,
+            "category": "university",
+            "note": "Attend according to the official university timetable.",
+            "track": true,
+            "passive": false
+          },
+          {
+            "id": "gym",
+            "name": "Gym Session",
+            "hours": 1.5,
+            "category": "health",
+            "track": true,
+            "passive": false,
+            "note": "Allow 90 minutes for training; travel may take additional time. This block counts 90 minutes of training or attendance."
+          },
+          {
+            "id": "english",
+            "name": "English Practice",
+            "hours": 0.5,
+            "category": "english",
+            "track": true,
+            "passive": false,
+            "note": "30 minutes of focused practice, ideally active listening or reading with vocabulary notes or a short summary."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 10.5,
+        "activeTrackedCount": 5
+      },
+      {
+        "id": "tue",
+        "name": "Tuesday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 4.0,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "class_programming",
+            "name": "Advanced Programming",
+            "hours": 3.0,
+            "category": "university",
+            "note": "Probability and Statistics are excluded from the schedule.",
+            "track": true,
+            "passive": false
+          },
+          {
+            "id": "gym",
+            "name": "Gym Session",
+            "hours": 1.5,
+            "category": "health",
+            "track": true,
+            "passive": false,
+            "note": "Allow 90 minutes for training; travel may take additional time. This block counts 90 minutes of training or attendance."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 10.5,
+        "activeTrackedCount": 4
+      },
+      {
+        "id": "wed",
+        "name": "Wednesday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 1.5,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "class_db_lab",
+            "name": "Database Lab",
+            "hours": 2.0,
+            "category": "university",
+            "note": "Two-hour block; the exact time follows the university timetable.",
+            "track": true,
+            "passive": false
+          },
+          {
+            "id": "class_algorithms",
+            "name": "Algorithm Design",
+            "hours": 3.0,
+            "category": "university",
+            "note": "Three-hour block; the exact time follows the university timetable.",
+            "track": true,
+            "passive": false
+          },
+          {
+            "id": "gym",
+            "name": "Gym Session",
+            "hours": 1.5,
+            "category": "health",
+            "track": true,
+            "passive": false,
+            "note": "Allow 90 minutes for training; travel may take additional time. This block counts 90 minutes of training or attendance."
+          },
+          {
+            "id": "english",
+            "name": "English Practice",
+            "hours": 0.5,
+            "category": "english",
+            "track": true,
+            "passive": false,
+            "note": "30 minutes of focused practice, ideally active listening or reading with vocabulary notes or a short summary."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 10.5,
+        "activeTrackedCount": 6
+      },
+      {
+        "id": "thu",
+        "name": "Thursday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 2.0,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "roadmap",
+            "name": "Deep Software Architect Roadmap Session",
+            "hours": 4.0,
+            "category": "roadmap",
+            "track": true,
+            "passive": false,
+            "note": "Split the session into 90-minute blocks. The outcome should be code, an experiment, an architecture decision, or an assessable document."
+          },
+          {
+            "id": "gym",
+            "name": "Gym Session",
+            "hours": 1.5,
+            "category": "health",
+            "track": true,
+            "passive": false,
+            "note": "Allow 90 minutes for training; travel may take additional time. This block counts 90 minutes of training or attendance."
+          },
+          {
+            "id": "growth",
+            "name": "Portfolio, Content, or Professional Asset",
+            "hours": 1.0,
+            "category": "personal",
+            "track": true,
+            "passive": false,
+            "note": "Work on the activity already chosen. Do not use this block to start a new side project."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 10.5,
+        "activeTrackedCount": 5
+      },
+      {
+        "id": "fri",
+        "name": "Friday",
+        "tasks": [
+          {
+            "id": "sleep",
+            "name": "Sleep & Recovery",
+            "hours": 8.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Planned sleep opportunity: 8 hours. Do not reduce sleep to make up for unfinished work."
+          },
+          {
+            "id": "personal_prep",
+            "name": "Personal Preparation & Hygiene",
+            "hours": 0.5,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "Get ready without rushing; this time is already included in the daily budget."
+          },
+          {
+            "id": "walk",
+            "name": "Morning Walk",
+            "hours": 0.5,
+            "category": "health",
+            "track": false,
+            "passive": true,
+            "note": "30 minutes at a sustainable pace. Track this habit separately in the Habits section."
+          },
+          {
+            "id": "planning",
+            "name": "Planning & Daily Shutdown",
+            "hours": 0.25,
+            "category": "routine",
+            "track": false,
+            "passive": true,
+            "note": "10 minutes to choose priorities and 5 minutes to close the day. Track habits separately."
+          },
+          {
+            "id": "company_core",
+            "name": "Core Company Engineering Work",
+            "hours": 1.5,
+            "category": "company",
+            "track": true,
+            "passive": false,
+            "note": "Record which company tasks moved forward, what you produced, and any blockers."
+          },
+          {
+            "id": "oversight",
+            "name": "WHOOP & U-FITPRO Oversight",
+            "hours": 2.0,
+            "category": "business",
+            "track": true,
+            "passive": false,
+            "note": "Two hours total for team oversight, task follow-up, and essential issues—separate from core engineering work."
+          },
+          {
+            "id": "roadmap",
+            "name": "Deep Software Architect Roadmap Session",
+            "hours": 4.0,
+            "category": "roadmap",
+            "track": true,
+            "passive": false,
+            "note": "Split the session into 90-minute blocks. The outcome should be code, an experiment, an architecture decision, or an assessable document."
+          },
+          {
+            "id": "english",
+            "name": "English Practice",
+            "hours": 0.5,
+            "category": "english",
+            "track": true,
+            "passive": false,
+            "note": "30 minutes of focused practice, ideally active listening or reading with vocabulary notes or a short summary."
+          },
+          {
+            "id": "meals",
+            "name": "Meals & Short Breaks",
+            "hours": 1.75,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Time for meals and short breaks; use the daily buffer when needed."
+          },
+          {
+            "id": "transitions",
+            "name": "Transitions & Activity Setup",
+            "hours": 0.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "For short commutes, changing spaces, and transitions between activities."
+          },
+          {
+            "id": "buffer",
+            "name": "Unplanned Buffer",
+            "hours": 1.0,
+            "category": "buffer",
+            "track": false,
+            "passive": true,
+            "note": "This time is deliberately left unassigned. Do not pre-fill it with new work."
+          },
+          {
+            "id": "weekly_recovery",
+            "name": "Extra End-of-Week Recovery Time",
+            "hours": 2.5,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "This time is reserved for end-of-week recovery and contingency. Do not fill it with overdue tasks."
+          },
+          {
+            "id": "free",
+            "name": "Rest & Personal Time",
+            "hours": 1.0,
+            "category": "recovery",
+            "track": false,
+            "passive": true,
+            "note": "Flexible time for rest and personal life. The schedule should not turn every minute into work."
+          }
+        ],
+        "totalHours": 24.0,
+        "trackedHours": 8.0,
+        "activeTrackedCount": 4
+      }
+    ],
+    "habits": [
+      {
+        "id": "morning_plan",
+        "name": "Morning Planning",
+        "detail": "10 minutes: choose one primary outcome and up to two secondary priorities",
+        "frequency": "daily",
+        "kind": "check"
+      },
+      {
+        "id": "morning_walk",
+        "name": "Morning Walk",
+        "detail": "30 minutes at a sustainable pace",
+        "frequency": "daily",
+        "kind": "check"
+      },
+      {
+        "id": "shutdown",
+        "name": "Daily Shutdown",
+        "detail": "5 minutes to record outcomes, blockers, and the next step",
+        "frequency": "daily",
+        "kind": "check"
+      },
+      {
+        "id": "sleep_hours",
+        "name": "Actual Sleep",
+        "detail": "Target: at least 7.5 hours; record the actual duration",
+        "frequency": "daily",
+        "kind": "hours"
+      }
+    ],
+    "weeklyTargets": {
+      "roadmapHours": 8,
+      "oversightHours": 14,
+      "gymSessions": 6,
+      "englishSessions": 4,
+      "classesHours": 15,
+      "sleepHoursPerNight": 8
+    },
+    "categories": [
+      {
+        "id": "company",
+        "label": "Core Company Work"
+      },
+      {
+        "id": "business",
+        "label": "WHOOP & U-FITPRO oversight"
+      },
+      {
+        "id": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "id": "university",
+        "label": "University"
+      },
+      {
+        "id": "health",
+        "label": "Fitness & Health"
+      },
+      {
+        "id": "english",
+        "label": "English"
+      },
+      {
+        "id": "personal",
+        "label": "Personal Growth"
+      },
+      {
+        "id": "recovery",
+        "label": "Sleep & Recovery"
+      },
+      {
+        "id": "routine",
+        "label": "Routine"
+      },
+      {
+        "id": "buffer",
+        "label": "Buffer"
+      }
+    ]
+  },
+  "dataNotes": "Kaizen OS primary data file. Execution logs, habits, reviews, and KPI snapshots are stored in this file."
+}

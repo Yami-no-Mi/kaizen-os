@@ -345,7 +345,7 @@ if(A.length)sc=k=>A.filter((_,j)=>pill(k,j)[0]==zT('انجام شد')).length;
 function pillars(p,i){const k=key(i);e('h2','',zT('پنج ستون: ')+fa(sc(k))+zT(' از ۵ (خودکار از روی تسک‌ها)'),p);A.forEach((a,j)=>{const[s,n]=pill(k,j),c=e('div','w'+(s==zT('رد شده')?' bad':''),'',p);e('b','',(s==zT('انجام شد')?'✓ ':s==zT('رد شده')?'✕ ':'○ ')+a+': '+s,c);e('small','',n,c).style.display='block'})}
 const zsave=save;save=k=>{if(k[0]=='d'&&S[k])S[k]={...S[k],pc:Math.round(zshare(k)*100)};zsave(k)};
 function zpc(k){const o=S[k];if(!o)return 0;if(o.pc!=null)return o.pc;let g=0,a=0;plan()[(dk(k).getDay()+1)%7].forEach(x=>{const d=done(k,x);if(x.w&&!d)return;const w=WT[x.p]||2;a+=w;if(d)g+=w});return a?Math.round(g/a*100):0}
-function zdays(){const t=dk(kd(today)),f=Object.keys(S).filter(k=>/^d-/.test(k)&&Object.keys(S[k]).some(z=>z!='_u')).map(dk).sort((a,b)=>a-b)[0]||t,r=[];for(const d=new Date(f);d<=t;d.setDate(d.getDate()+1))r.push([new Date(d),zpc(kd(d))]);return r}
+function zdays(){const t=dk(kd(today)),f=Object.keys(S).filter(k=>/^d-/.test(k)&&Object.keys(S[k]).some(z=>z!='_u')).map(dk).filter(d=>d<=t).sort((a,b)=>a-b)[0]||t,r=[];for(const d=new Date(f);d<=t;d.setDate(d.getDate()+1))r.push([new Date(d),zpc(kd(d))]);return r}
 const zavg=a=>Math.round(a.reduce((s,x)=>s+x,0)/a.length);
 function hist(p,pr){const D0=zdays(),n=D0.length,W=Math.max(340,n*9),F=new Intl.DateTimeFormat(LG().loc,{dateStyle:'medium'}),M=new Intl.DateTimeFormat(LG().loc,{month:'long',year:'numeric'});
 e('h2','',zT('نمودار فراوانی از شروع کایزن'),p);e('div','m',zT('از ')+F.format(D0[0][0])+' | '+fa(n)+zT(' روز | میانگین ')+fa(zavg(D0.map(x=>x[1])))+zT('٪'),p);
